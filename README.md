@@ -70,7 +70,3 @@ Generate toll receipts
 Add authentication system
 
 Deploy as web application using Spring Boot
-
-👨‍💻 Author
-
-Jai Krishna
